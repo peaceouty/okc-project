@@ -1,7 +1,7 @@
 # Submission Information
 
-Applicant Name:
+Applicant Name: [Your Full Name]
 
-Applicant Email Address:
+Applicant Email Address: [your.email@example.com]
 
-Deployed Project URL:
+Deployed Project URL: [Will be added after Railway deployment]
