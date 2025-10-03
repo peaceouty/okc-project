@@ -1,7 +1,7 @@
 # Submission Information
 
-Applicant Name: [Your Full Name]
+Applicant Name: Sebastian Shuai
 
-Applicant Email Address: [your.email@example.com]
+Applicant Email Address: z6603909@gmail.com
 
 Deployed Project URL: [Will be added after Railway deployment]

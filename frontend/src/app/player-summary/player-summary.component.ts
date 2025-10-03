@@ -8,6 +8,7 @@ import {
 import {ActivatedRoute} from '@angular/router';
 import {untilDestroyed, UntilDestroy} from '@ngneat/until-destroy';
 import {PlayersService} from '../_services/players.service';
+import {PlayerSummary} from './player-summary.interface';
 
 @UntilDestroy()
 @Component({
@@ -17,6 +18,7 @@ import {PlayersService} from '../_services/players.service';
   encapsulation: ViewEncapsulation.None,
 })
 export class PlayerSummaryComponent implements OnInit, OnDestroy {
+  playerData: PlayerSummary | null = null;
 
   constructor(
     protected activatedRoute: ActivatedRoute,
@@ -28,7 +30,8 @@ export class PlayerSummaryComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     this.playersService.getPlayerSummary(1).pipe(untilDestroyed(this)).subscribe(data => {
-      console.log(data.apiResponse);
+      this.playerData = data.apiResponse as PlayerSummary;
+      console.log('Player summary loaded:', this.playerData);
     });
   }
 
